@@ -57,7 +57,7 @@ class _NewsPageState extends State<NewsPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("📰 Rival News"),
+        title: const Text("📰 Ditz Nyuws"),
         centerTitle: true,
         backgroundColor: const Color.fromARGB(255, 255, 43, 145),
         foregroundColor: Colors.white,
